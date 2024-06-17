@@ -25,6 +25,7 @@ def topological_sort(n, edges):
 
 
 # ---------------------------------------------------------------------
+
 def DFS(graph, v, visited, recursion_stack, stack):
     visited[v] = True
     recursion_stack[v] = True  # used to identify cycles
@@ -41,8 +42,8 @@ def DFS(graph, v, visited, recursion_stack, stack):
     stack.insert(0, v)
     return False
 
-
 # ----------------------------------------------------------------------
+
 n, m = map(int, input().strip().split())
 edges = [tuple(map(int, input().strip().split())) for _ in range(m)]
 
